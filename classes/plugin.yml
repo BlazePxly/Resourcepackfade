@@ -1,0 +1,7 @@
+name: ResourcepackFade
+version: '1.0'
+main: org.blazepxly.resourcepackFade.ResourcepackFade
+api-version: '1.21'
+authors: [ BlazePxly ]
+description: Give blindness upon loading resourcepack
+depend: [ ProtocolLib ]
